@@ -1,0 +1,23 @@
+```python
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+random_number = generate_random_number()
+print(f"The random number is: {random_number}")
+
+if random_number % 2 == 0:
+    print("The number is even")
+else:
+    print("The number is odd")
+
+random_list = [random.randint(1, 10) for _ in range(5)]
+print("Random list:", random_list)
+
+average = sum(random_list) / len(random_list)
+print("Average of the random list:", average)
+
+sorted_list = sorted(random_list)
+print("Sorted random list:", sorted_list)
+```
